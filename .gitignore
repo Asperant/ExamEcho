@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Local secrets and env files
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts
+chroma_data/
+data/
+*.db
+
+# Local tooling/state files
+PROJECT_STATE.txt
+scratch/
+AGENTS.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
