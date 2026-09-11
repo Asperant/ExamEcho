@@ -234,3 +234,7 @@ Katkı süreci için [CONTRIBUTING.md](./CONTRIBUTING.md) dosyasını inceleyin.
 ## Güvenlik
 
 Güvenlik bildirimi için [SECURITY.md](./SECURITY.md) dosyasını inceleyin.
+
+## Lisans
+
+[MIT](./LICENSE)
